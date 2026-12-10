@@ -43,7 +43,7 @@ DIMENSIONS <- list(
     prc_iqr             = PRC_IQR
   ),
 
-  # Axis C: chronic poverty (HANDLS)
+  # Axis C: poverty (HANDLS)
   poverty_ses = list(
     name                = "poverty_ses",
     axis_prefix         = "C",
@@ -87,7 +87,7 @@ DIMENSIONS <- list(
     prc_iqr             = PRC_IQR
   ),
 
-  # Axis D: early-life adversity (CD14+ monocytes)
+  # Axis D: childhood adversity (CD14+ monocytes)
   early_adversity = list(
     name                = "early_adversity",
     axis_prefix         = "D",

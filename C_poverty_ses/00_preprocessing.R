@@ -1,5 +1,5 @@
 ################################################################################
-#             PREPROCESSING - CHRONIC POVERTY (Axis C, GSE221766)
+#             PREPROCESSING - POVERTY (Axis C, GSE221766)
 ################################################################################
 #namefile: 00_preprocessing.R
 #creation dt: 15/08/2026

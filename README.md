@@ -1,11 +1,11 @@
-# Below the Threshold
+# Adversity Transcriptome
 
 Code and results for the MSc thesis
 
-> **Below the threshold: the transcriptomic trace of acute trauma, its transfer to chronic poverty and the burden of psychosocial adversity on population health**
+> **A bioinformatics approach to investigate the transcriptomic trace of acute trauma, its transfer to poverty and the burden of psychosocial adversity on population health**
 >
 > Gaia Scarponi, MSc in Artificial Intelligence and Robotics, Sapienza University of Rome, Department of Computer, Control and Management Engineering "Antonio Ruberti", academic year 2025/2026.
-> Advisor: Prof. Giulia Fiscon. Co-advisor: Dr. Federica D'Annunzio.
+> Advisor: Giulia Fiscon. Co-advisor: Federica D'Annunzio.
 
 ## Overview
 
@@ -15,8 +15,8 @@ The thesis compares four forms of psychosocial adversity, each represented by on
 |---|---|---|---|
 | A | Acute mass trauma (World Trade Center responders, PTSD) | GSE97356 | whole blood, RNA-seq |
 | B | War and combat trauma (US Marines, PTSD) | GSE64813 | leukocytes, RNA-seq |
-| C | Chronic poverty (HANDLS, below vs above 125% of the poverty line) | GSE221766 | PBMCs, RNA-seq |
-| D | Early-life adversity | GSE70603 | CD14+ monocytes, microarray |
+| C | Poverty (HANDLS, below vs above 125% of the poverty line) | GSE221766 | PBMCs, RNA-seq |
+| D | Childhood adversity | GSE70603 | CD14+ monocytes, microarray |
 
 Two readings of the same four exposures are produced:
 
@@ -70,7 +70,7 @@ The analyses were run in R 4.6.1; package versions are listed in `sessionInfo_R.
 
 If you use this code or these results, please cite the thesis:
 
-Scarponi, G. (2026). *Below the Threshold: The Transcriptomic Trace of Acute Trauma, Its Transfer to Chronic Poverty and the Burden of Psychosocial Adversity on Population Health*. MSc thesis, Sapienza University of Rome.
+Scarponi, G. (2026). *A Bioinformatics Approach to Investigate the Transcriptomic Trace of Acute Trauma, Its Transfer to Poverty and the Burden of Psychosocial Adversity on Population Health*. MSc thesis, Sapienza University of Rome.
 
 ## License
 

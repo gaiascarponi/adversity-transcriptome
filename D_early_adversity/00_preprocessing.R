@@ -1,5 +1,5 @@
 ################################################################################
-#           PREPROCESSING - EARLY-LIFE ADVERSITY (Axis D, GSE70603)
+#           PREPROCESSING - CHILDHOOD ADVERSITY (Axis D, GSE70603)
 ################################################################################
 #namefile: 00_preprocessing.R
 #creation dt: 15/08/2026

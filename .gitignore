@@ -1,5 +1,5 @@
 # ------------------------------------------------------------------
-# below-the-threshold: what is NOT versioned
+# adversity-transcriptome: what is NOT versioned
 # Rule: everything is versioned (code and results) except the input
 # data downloaded from public sources and files above GitHub's
 # 100 MB limit. Empty input folders are kept (.gitkeep) to show the

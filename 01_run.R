@@ -1,5 +1,5 @@
 ################################################################################
-#                     BELOW THE THRESHOLD: FULL PIPELINE
+#                     ADVERSITY TRANSCRIPTOME: FULL PIPELINE
 ################################################################################
 # Run from the project root (open Project.Rproj), so that all paths are relative.
 # Input data must be downloaded first (see README.md, "Data not included").

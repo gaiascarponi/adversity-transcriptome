@@ -1,5 +1,5 @@
 ################################################################################
-#       FUNCTIONAL ENRICHMENT (GO / enrichR) - CHRONIC POVERTY (Axis C)
+#       FUNCTIONAL ENRICHMENT (GO / enrichR) - POVERTY (Axis C)
 ################################################################################
 #namefile: 02_enrichment.R
 #creation dt: 15/08/2026

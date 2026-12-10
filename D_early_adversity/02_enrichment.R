@@ -1,5 +1,5 @@
 ################################################################################
-#      FUNCTIONAL ENRICHMENT (ORA + GSEA) - EARLY-LIFE ADVERSITY (Axis D)
+#      FUNCTIONAL ENRICHMENT (ORA + GSEA) - CHILDHOOD ADVERSITY (Axis D)
 ################################################################################
 #namefile: 02_enrichment.R
 #creation dt: 15/08/2026
